@@ -1,0 +1,98 @@
+# Visual Studio 2015/2017/2019/2022 cache/options directory
+.vs/
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Unreal Engine cache files
+DerivedDataCache/
+Intermediate/
+Saved/
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Unreal-specific
+Build/
+Binaries/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Don't ignore Binaries for plugins you've built
+!Plugins/*/Binaries/ThirdParty/
+
+# Config files - be careful with these
+# You might want to commit DefaultEngine.ini and DefaultGame.ini
+# but ignore the Saved/Config folder
+Saved/Config/
+
+# Content that should typically not be committed
+Content/Collections/*
+Content/Developers/*
+Content/StarterContent/*
+
+# Cache files for the editor
+FileOpenOrder/
+DerivedDataCache/
+
+# Starter Content (optional - uncomment if you don't want it)
+# StarterContent/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.swp
+*.swo
+*~
